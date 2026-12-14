@@ -222,6 +222,23 @@
       letter-spacing: 0.05em;
     }
 
+    /* --- Single image layout --- */
+    .gallery-stack.gallery-single {
+      height: auto;
+    }
+    .gallery-stack.gallery-single .gphoto:nth-child(1) {
+      position: relative;
+      width: 100%;
+      height: auto;
+      top: auto;
+      left: auto;
+      transform: rotate(0deg);
+    }
+    .gallery-stack.gallery-single .gphoto img {
+      height: auto;
+      filter: brightness(1);
+    }
+
     /* --- Lightbox --- */
     .lightbox-overlay {
       display: none;
@@ -366,8 +383,35 @@
   <section class="activities-section">
     <div class="activities-wrapper">
 
-      <!-- ── ACTIVITY 1 : Hackathon ── -->
+      <!-- ── ACTIVITY 1 : DiNext'26 Hackathon ── -->
       <div class="activity-block" data-activity="0">
+        <div class="activity-info">
+          <span class="activity-tag"><i class="fas fa-code"></i> Competition</span>
+          <h2>Hackathon — <span>DiNext'26</span></h2>
+          <div class="activity-meta">
+            <span><i class="fas fa-calendar-alt"></i> 22 – 23 May 2026</span>
+            <span><i class="fas fa-map-marker-alt"></i> Faculté des Sciences d'Oujda</span>
+          </div>
+          <p>Took part in DiNext'26, organized by the FISTO and Enactus ENCGO clubs at the Faculty of Sciences of Oujda (Department of Computer Science, Université Mohammed Premier). Collaborated in a team to design and prototype a tech solution within a limited time.</p>
+          <ul class="activity-highlights">
+            <li>Teamwork and rapid prototyping under time constraints</li>
+            <li>Networking with students, professors and industry speakers</li>
+            <li>Certificate of participation delivered by the conference chair</li>
+          </ul>
+        </div>
+        <div class="activity-gallery">
+          <div class="gallery-stack gallery-single" data-gallery="0">
+            <div class="gphoto" data-index="0">
+              <img src="Media/dinext_attestation.png" alt="DiNext'26 certificate of participation" />
+            </div>
+          </div>
+        </div>
+      </div>
+
+      <div class="activity-divider"></div>
+
+      <!-- ── ACTIVITY 2 : Hackathon ── -->
+      <div class="activity-block reverse" data-activity="1">
         <div class="activity-info">
           <span class="activity-tag"><i class="fas fa-code"></i> Competition</span>
           <h2>National <span>Hackathon</span></h2>
@@ -383,9 +427,9 @@
           </ul>
         </div>
         <div class="activity-gallery">
-          <div class="gallery-stack" data-gallery="0">
+          <div class="gallery-stack" data-gallery="1">
             <div class="gphoto" data-index="0">
-              <img src="Media/hackathon2.jpeg" alt="Hackathon photo 1" />
+              <img src="Media/hackathon1.jpeg" alt="Hackathon photo 1" />
               <span class="gphoto-badge">01</span>
             </div>
             <div class="gphoto" data-index="1">
@@ -402,8 +446,8 @@
 
       <div class="activity-divider"></div>
 
-      <!-- ── ACTIVITY 2 : MSO Animator ── -->
-      <div class="activity-block reverse" data-activity="1">
+      <!-- ── ACTIVITY 3 : MSO Animator ── -->
+      <div class="activity-block" data-activity="2">
         <div class="activity-info">
           <span class="activity-tag"><i class="fas fa-users"></i> Outreach</span>
           <h2>Animator — <span>MSO</span></h2>
@@ -419,9 +463,9 @@
           </ul>
         </div>
         <div class="activity-gallery">
-          <div class="gallery-stack" data-gallery="1">
+          <div class="gallery-stack" data-gallery="2">
             <div class="gphoto" data-index="0">
-              <img src="Media/mso1.jpeg" alt="MSO photo 1" />
+              <img src="Media/mso1.png" alt="MSO photo 1" />
               <span class="gphoto-badge">01</span>
             </div>
             <div class="gphoto" data-index="1">
@@ -438,13 +482,13 @@
 
       <div class="activity-divider"></div>
 
-      <!-- ── ACTIVITY 3 : ITIRC Club ENSAO ── -->
-      <div class="activity-block" data-activity="2">
+      <!-- ── ACTIVITY 4 : ITIRC Club ENSAO ── -->
+      <div class="activity-block reverse" data-activity="3">
         <div class="activity-info">
           <span class="activity-tag"><i class="fas fa-laptop-code"></i> Club</span>
           <h2>Member — ITIRC Club <span>ENSAO</span></h2>
           <div class="activity-meta">
-            <span><i class="fas fa-calendar-alt"></i> 2024 – Present</span>
+            <span><i class="fas fa-calendar-alt"></i> 2024 – 2026</span>
             <span><i class="fas fa-map-marker-alt"></i> Oujda</span>
           </div>
           <p>Active member of the ENSAO IT club, contributing to technical events, coding workshops, and peer knowledge-sharing sessions in networks and IoT.</p>
@@ -455,7 +499,7 @@
           </ul>
         </div>
         <div class="activity-gallery">
-          <div class="gallery-stack" data-gallery="2">
+          <div class="gallery-stack" data-gallery="3">
             <div class="gphoto" data-index="0">
               <img src="Media/club_it1.jpeg" alt="IT Club photo 1" />
               <span class="gphoto-badge">01</span>
@@ -474,8 +518,8 @@
 
       <div class="activity-divider"></div>
 
-      <!-- ── ACTIVITY 4 : Festival des Sciences ── -->
-      <div class="activity-block reverse" data-activity="3">
+      <!-- ── ACTIVITY 5 : Festival des Sciences ── -->
+      <div class="activity-block" data-activity="4">
         <div class="activity-info">
           <span class="activity-tag"><i class="fas fa-flask"></i> Science</span>
           <h2>Festival des <span>Sciences d'Oujda</span></h2>
@@ -491,9 +535,9 @@
           </ul>
         </div>
         <div class="activity-gallery">
-          <div class="gallery-stack" data-gallery="3">
+          <div class="gallery-stack" data-gallery="4">
             <div class="gphoto" data-index="0">
-              <img src="Media/festival_sciences2.jpeg" alt="Festival photo 1" />
+              <img src="Media/festival_sciences2.png" alt="Festival photo 1" />
               <span class="gphoto-badge">01</span>
             </div>
             <div class="gphoto" data-index="1">
@@ -510,8 +554,8 @@
 
       <div class="activity-divider"></div>
 
-      <!-- ── ACTIVITY 5 : Workshop École Primaire ── -->
-      <div class="activity-block" data-activity="4">
+      <!-- ── ACTIVITY 6 : Workshop École Primaire ── -->
+      <div class="activity-block reverse" data-activity="5">
         <div class="activity-info">
           <span class="activity-tag"><i class="fas fa-chalkboard-teacher"></i> Teaching</span>
           <h2>Workshop Facilitator — <span>École Mohammed El Arabi</span></h2>
@@ -527,7 +571,7 @@
           </ul>
         </div>
         <div class="activity-gallery">
-          <div class="gallery-stack" data-gallery="4">
+          <div class="gallery-stack" data-gallery="5">
             <div class="gphoto" data-index="0">
               <img src="Media/ecole_primaire1.jpeg" alt="Workshop photo 1" />
               <span class="gphoto-badge">01</span>
@@ -590,24 +634,29 @@
 
     let currentGallery = [];
     let currentIndex   = 0;
+    let currentTitle   = '';
 
     function openLightbox(imgs, index, title) {
       currentGallery = imgs;
       currentIndex   = index;
-      updateLightbox(title);
+      currentTitle   = title || '';
+      updateLightbox();
       lightbox.classList.add('active');
       document.body.style.overflow = 'hidden';
     }
 
-    function updateLightbox(title) {
+    function updateLightbox() {
       lbImg.src = currentGallery[currentIndex];
-      lbCaption.textContent = (title || '') + ' — ' + (currentIndex + 1) + ' / ' + currentGallery.length;
+      lbCaption.textContent = currentTitle + ' — ' + (currentIndex + 1) + ' / ' + currentGallery.length;
+      const multi = currentGallery.length > 1;
+      document.getElementById('lbPrev').style.display = multi ? '' : 'none';
+      document.getElementById('lbNext').style.display = multi ? '' : 'none';
       // dots
       lbDots.innerHTML = '';
-      currentGallery.forEach((_, i) => {
+      if (multi) currentGallery.forEach((_, i) => {
         const d = document.createElement('span');
         if (i === currentIndex) d.classList.add('active');
-        d.onclick = () => { currentIndex = i; updateLightbox(title); };
+        d.onclick = () => { currentIndex = i; updateLightbox(); };
         lbDots.appendChild(d);
       });
     }
